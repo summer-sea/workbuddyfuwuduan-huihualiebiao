@@ -1,0 +1,22 @@
+{
+  "name": "codebuddy-session-history",
+  "owner": {
+    "name": "summer-sea"
+  },
+  "description": "Collapsible session history sidebar Mod for CodeBuddy Code Web UI",
+  "plugins": [
+    {
+      "name": "session-history",
+      "source": "./plugins/session-history",
+      "description": "Collapsible sidebar session history with search and one-click switching in CodeBuddy Code Web UI",
+      "version": "1.0.0",
+      "author": {
+        "name": "summer-sea"
+      },
+      "homepage": "https://github.com/summer-sea/codebuddy-session-history",
+      "repository": "https://github.com/summer-sea/codebuddy-session-history",
+      "keywords": ["web-ui", "mod", "sessions", "sidebar"],
+      "category": "开发工具"
+    }
+  ]
+}

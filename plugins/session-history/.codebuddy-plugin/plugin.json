@@ -1,0 +1,17 @@
+{
+  "name": "session-history",
+  "version": "1.0.0",
+  "description": "Collapsible sidebar session history with search and one-click switching in CodeBuddy Code Web UI",
+  "author": {
+    "name": "summer-sea"
+  },
+  "homepage": "https://github.com/summer-sea/codebuddy-session-history",
+  "repository": "https://github.com/summer-sea/codebuddy-session-history",
+  "keywords": ["web-ui", "mod", "sessions", "sidebar"],
+  "client": {
+    "platform": "web",
+    "entry": "client/index.js",
+    "format": "module",
+    "apiVersion": 1
+  }
+}

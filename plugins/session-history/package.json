@@ -1,0 +1,7 @@
+{
+  "name": "session-history",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Collapsible sidebar session history with search and one-click switching in CodeBuddy Code Web UI",
+  "files": [".codebuddy-plugin", "client"]
+}
