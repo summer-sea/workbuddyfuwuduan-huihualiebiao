@@ -18,8 +18,8 @@
 ### 方式一：通过本仓库作为插件市场（推荐）
 
 ```bash
-/plugin marketplace add summer-sea/codebuddy-session-history
-/plugin install session-history@codebuddy-session-history
+/plugin marketplace add summer-sea/workbuddyfuwuduan-huihualiebiao
+/plugin install session-history@workbuddyfuwuduan-huihualiebiao
 /reload-plugins
 ```
 
@@ -35,8 +35,8 @@ codebuddy --serve --host <你的IP> --port 7890 --auth password \
 ## 卸载
 
 ```bash
-/plugin uninstall session-history@codebuddy-session-history
-/plugin marketplace remove codebuddy-session-history
+/plugin uninstall session-history@workbuddyfuwuduan-huihualiebiao
+/plugin marketplace remove workbuddyfuwuduan-huihualiebiao
 ```
 
 ## 目录结构
